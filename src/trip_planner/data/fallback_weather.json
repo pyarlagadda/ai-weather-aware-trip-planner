@@ -1,0 +1,95 @@
+{
+  "Chicago": {
+    "2026-12-06": [
+      {
+        "period": "morning",
+        "temperature_c": 9,
+        "precipitation_probability_pct": 80,
+        "precipitation_mm": 3,
+        "wind_kph": 12,
+        "conditions": "Rain likely (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "afternoon",
+        "temperature_c": 12,
+        "precipitation_probability_pct": 20,
+        "precipitation_mm": 0,
+        "wind_kph": 12,
+        "conditions": "Mostly clear (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "evening",
+        "temperature_c": 7,
+        "precipitation_probability_pct": 60,
+        "precipitation_mm": 1,
+        "wind_kph": 12,
+        "conditions": "Rain likely (synthetic)",
+        "severe": false
+      }
+    ]
+  },
+  "New York": {
+    "2026-12-06": [
+      {
+        "period": "morning",
+        "temperature_c": 9,
+        "precipitation_probability_pct": 80,
+        "precipitation_mm": 3,
+        "wind_kph": 12,
+        "conditions": "Rain likely (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "afternoon",
+        "temperature_c": 12,
+        "precipitation_probability_pct": 20,
+        "precipitation_mm": 0,
+        "wind_kph": 12,
+        "conditions": "Mostly clear (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "evening",
+        "temperature_c": 7,
+        "precipitation_probability_pct": 60,
+        "precipitation_mm": 1,
+        "wind_kph": 12,
+        "conditions": "Rain likely (synthetic)",
+        "severe": false
+      }
+    ]
+  },
+  "Seattle": {
+    "2026-12-06": [
+      {
+        "period": "morning",
+        "temperature_c": 9,
+        "precipitation_probability_pct": 80,
+        "precipitation_mm": 3,
+        "wind_kph": 12,
+        "conditions": "Rain likely (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "afternoon",
+        "temperature_c": 12,
+        "precipitation_probability_pct": 20,
+        "precipitation_mm": 0,
+        "wind_kph": 12,
+        "conditions": "Mostly clear (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "evening",
+        "temperature_c": 7,
+        "precipitation_probability_pct": 60,
+        "precipitation_mm": 1,
+        "wind_kph": 12,
+        "conditions": "Rain likely (synthetic)",
+        "severe": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "Chicago": {
+    "2026-12-05": [
+      {
+        "period": "morning",
+        "temperature_c": 8,
+        "precipitation_probability_pct": 10,
+        "precipitation_mm": 0,
+        "wind_kph": 12,
+        "conditions": "Mostly clear (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "afternoon",
+        "temperature_c": 10,
+        "precipitation_probability_pct": 80,
+        "precipitation_mm": 3,
+        "wind_kph": 12,
+        "conditions": "Rain likely (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "evening",
+        "temperature_c": 6,
+        "precipitation_probability_pct": 20,
+        "precipitation_mm": 0,
+        "wind_kph": 12,
+        "conditions": "Mostly clear (synthetic)",
+        "severe": false
+      }
+    ],
+    "2026-12-07": [
+      {
+        "period": "morning",
+        "temperature_c": 7,
+        "precipitation_probability_pct": 10,
+        "precipitation_mm": 0,
+        "wind_kph": 12,
+        "conditions": "Mostly clear (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "afternoon",
+        "temperature_c": 11,
+        "precipitation_probability_pct": 15,
+        "precipitation_mm": 0,
+        "wind_kph": 12,
+        "conditions": "Mostly clear (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "evening",
+        "temperature_c": 6,
+        "precipitation_probability_pct": 10,
+        "precipitation_mm": 0,
+        "wind_kph": 12,
+        "conditions": "Mostly clear (synthetic)",
+        "severe": false
+      }
+    ]
+  },
+  "New York": {
+    "2026-12-05": [
+      {
+        "period": "morning",
+        "temperature_c": 9,
+        "precipitation_probability_pct": 5,
+        "precipitation_mm": 0,
+        "wind_kph": 12,
+        "conditions": "Mostly clear (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "afternoon",
+        "temperature_c": 12,
+        "precipitation_probability_pct": 70,
+        "precipitation_mm": 2,
+        "wind_kph": 12,
+        "conditions": "Rain likely (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "evening",
+        "temperature_c": 7,
+        "precipitation_probability_pct": 20,
+        "precipitation_mm": 0,
+        "wind_kph": 12,
+        "conditions": "Mostly clear (synthetic)",
+        "severe": false
+      }
+    ]
+  },
+  "Seattle": {
+    "2026-12-05": [
+      {
+        "period": "morning",
+        "temperature_c": 8,
+        "precipitation_probability_pct": 70,
+        "precipitation_mm": 2,
+        "wind_kph": 12,
+        "conditions": "Rain likely (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "afternoon",
+        "temperature_c": 10,
+        "precipitation_probability_pct": 20,
+        "precipitation_mm": 0,
+        "wind_kph": 12,
+        "conditions": "Mostly clear (synthetic)",
+        "severe": false
+      },
+      {
+        "period": "evening",
+        "temperature_c": 6,
+        "precipitation_probability_pct": 80,
+        "precipitation_mm": 4,
+        "wind_kph": 12,
+        "conditions": "Rain likely (synthetic)",
+        "severe": false
+      }
+    ]
+  }
+}
